@@ -7,3 +7,4 @@ Controls:
 *  Num1 - Force next block to be a rod shape (cheat D:)
 *  Esc - Pause
  
+This application was created as a course project for an educational institution.
